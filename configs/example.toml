@@ -1,0 +1,10 @@
+manifest = "../local/manifest.csv"
+path_column = "path"
+label_column = "category"
+split_column = "split"
+model = "facebook/dinov2-small"
+device = "cpu"
+batch_size = 8
+method = "zip"
+beta = 20.0
+output_dir = "../outputs"

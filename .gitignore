@@ -1,0 +1,9 @@
+*
+!*/
+!.gitignore
+!README.md
+!requirements.txt
+!src/*.py
+!experiments/*.py
+!configs/example.toml
+!jobs/retrieval.slurm
